@@ -1,0 +1,112 @@
+{
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
+
+  "wallpaper": "https://raw.githubusercontent.com/danqilin710/tvbox-config/main/bg.jpg",
+
+  "sites": [
+    {
+      "key": "红牛",
+      "name": "麒麟┃红牛",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "最大",
+      "name": "麒麟┃最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "量子",
+      "name": "麒麟┃量子",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+
+    {
+      "key": "Guazi",
+      "name": "🚀┃瓜子┃秒播",
+      "type": 3,
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Guazi"
+    },
+
+    {
+      "key": "woWogg",
+      "name": "🌟┃玩偶┃4K",
+      "type": 3,
+      "api": "csp_WoggAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "woWogg"
+    },
+
+    {
+      "key": "PanHj",
+      "name": "💎┃花卷┃4K",
+      "type": 3,
+      "api": "csp_PanHjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "PanHj"
+    },
+
+    {
+      "key": "Lib",
+      "name": "🛸┃立播┃测试",
+      "type": 3,
+      "api": "csp_Libvio",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+
+    {
+      "key": "Cz",
+      "name": "🛸┃厂长┃测试",
+      "type": 3,
+      "api": "csp_NewCz",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+
+    {
+      "key": "zxzj",
+      "name": "🛸┃在线┃测试",
+      "type": 3,
+      "api": "csp_Zxzj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    }
+  ],
+
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "pptv",
+    "mgtv",
+    "wasu"
+  ],
+
+  "ads": []
+}
