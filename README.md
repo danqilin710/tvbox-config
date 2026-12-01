@@ -1,1 +1,2 @@
-TVBox Takagen99
+本项目为个人定制测试版本，不在任何应用商店上架。
+专用播放TVBox Takagen99
