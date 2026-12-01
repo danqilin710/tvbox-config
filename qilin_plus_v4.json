@@ -5,7 +5,7 @@
 
   "sites": [
     {
-      "key": "红牛",
+      "key": "hongniu",
       "name": "🥇┃红牛",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
@@ -15,7 +15,7 @@
     },
 
     {
-      "key": "最大",
+      "key": "zuida",
       "name": "🏅┃最大",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod",
@@ -35,23 +35,24 @@
     },
 
     {
-      "key": "Bdys_spider",
+      "key": "Bdys",
       "name": "⭐┃哔滴",
       "type": 3,
       "api": "csp_Bdys01",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
+      "changeable": 1,
+      "filterable": 1
     },
 
     {
-      "key": "荐片",
+      "key": "Jianpian",
       "name": "⭐┃荐片",
       "type": 3,
       "api": "csp_Jianpian",
       "searchable": 1,
       "quickSearch": 1,
+      "changeable": 1,
       "filterable": 1
     },
 
@@ -62,11 +63,12 @@
       "api": "csp_Libvio",
       "searchable": 1,
       "quickSearch": 1,
+      "changeable": 1,
       "filterable": 1
     },
 
     {
-      "key": "ddys",
+      "key": "Ddys",
       "name": "⭐┃低端影视",
       "type": 3,
       "api": "csp_Ddys",
