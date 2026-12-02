@@ -4,13 +4,22 @@
   "wallpaper": "https://raw.githubusercontent.com/danqilin710/tvbox-config/main/bg.jpg",
 
   "lives": [
-    {
-      "name": "麒麟直播",
-      "type": 0,
-      "url": "https://live.fanmingming.com/tv/m3u/merged.m3u",
-      "playerType": 1
-    },
-  ],
+  {
+    "name": "YueChan",
+    "type": 0,
+    "url": "https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u"
+  },
+  {
+    "name": "APTV",
+    "type": 0,
+    "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u"
+  },
+  {
+    "name": "FanIPTV-http",
+    "type": 0,
+    "url": "http://live.fanmingming.com/tv/m3u/merged.m3u"
+  }
+]
 
   "sites": [
     {
