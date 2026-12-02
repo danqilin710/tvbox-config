@@ -3,12 +3,12 @@
 
   "wallpaper": "https://raw.githubusercontent.com/danqilin710/tvbox-config/main/bg.jpg",
 
-  "lives":[
+  "lives": [
   {
     "name": "Kimentanm",
     "type": 0,
-    "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u",
-    "playerType": 1
+    "url": 
+  "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
   },
   {
     "name": "FanIPTV",
