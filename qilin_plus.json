@@ -7,8 +7,9 @@
   {
     "name":"麒麟直播",
     "type":0,
-    "url":"https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u",
-    "playerType":2
+    "url":
+"https://mirror.ghproxy.com/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    "playerType":1
   }
 ]
 
