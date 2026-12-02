@@ -7,7 +7,7 @@
     {
       "name": "麒麟直播",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/danqilin710/tvbox-config@main/qilin_live_fast_test.txt",
+      "url": "https://raw.githubusercontent.com/danqilin710/tvbox-config/main/qilin_live_light.txt",
       "playerType": 1
     },
     {
@@ -19,7 +19,7 @@
     {
       "name": "麒麟直播┃备用整理版",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/danqilin710/tvbox-config@main/qilin_live_light.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/danqilin710/tvbox-config@main/qilin_live_fast_test.txt",
       "playerType": 1
     }
   ],
