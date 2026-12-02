@@ -5,11 +5,16 @@
 
   "lives":[
   {
-    "name":"麒麟直播",
-    "type":0,
-    "url":
-"https://mirror.ghproxy.com/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-    "playerType":1
+    "name": "Kimentanm",
+    "type": 0,
+    "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u",
+    "playerType": 1
+  },
+  {
+    "name": "FanIPTV",
+    "type": 0,
+    "url": "https://live.fanmingming.com/tv/m3u/merged.m3u",
+    "playerType": 1
   }
 ]
 
