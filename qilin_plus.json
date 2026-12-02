@@ -9,13 +9,13 @@
     "type": 0,
     "url": 
   "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"
-  },
+  }
   {
     "name": "FanIPTV",
     "type": 0,
     "url": "https://live.fanmingming.com/tv/m3u/merged.m3u",
     "playerType": 1
-  }
+  },
 ]
 
   "sites": [
