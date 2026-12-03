@@ -8,7 +8,7 @@
     "name": "麒麟直播",
     "type": 3,
     "url": "https://raw.githubusercontent.com/danqilin710/tvbox-config/main/iptv.m3u",
-    "playerType": 3
+    "playerType": 1
   }
 ],
 
